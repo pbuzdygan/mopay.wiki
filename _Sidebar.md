@@ -7,6 +7,7 @@
 ### Funkcje / Moduły
 - [Moduły](Modules)
 - [Moduł: <Nazwa>](Module-Nazwa)
+- [Import template (XLSX)](Import-Template)
 
 ### Pomoc
 - [Troubleshooting](Troubleshooting)
